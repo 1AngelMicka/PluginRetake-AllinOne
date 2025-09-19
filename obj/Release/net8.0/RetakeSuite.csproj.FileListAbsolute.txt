@@ -1,0 +1,12 @@
+C:\Users\Angel\Desktop\RSanity\bin\Release\net8.0\RetakeSuite.deps.json
+C:\Users\Angel\Desktop\RSanity\bin\Release\net8.0\RetakeSuite.dll
+C:\Users\Angel\Desktop\RSanity\bin\Release\net8.0\RetakeSuite.pdb
+C:\Users\Angel\Desktop\RSanity\obj\Release\net8.0\RetakeSuite.csproj.AssemblyReference.cache
+C:\Users\Angel\Desktop\RSanity\obj\Release\net8.0\RetakeSuite.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Angel\Desktop\RSanity\obj\Release\net8.0\RetakeSuite.AssemblyInfoInputs.cache
+C:\Users\Angel\Desktop\RSanity\obj\Release\net8.0\RetakeSuite.AssemblyInfo.cs
+C:\Users\Angel\Desktop\RSanity\obj\Release\net8.0\RetakeSuite.csproj.CoreCompileInputs.cache
+C:\Users\Angel\Desktop\RSanity\obj\Release\net8.0\RetakeSuite.dll
+C:\Users\Angel\Desktop\RSanity\obj\Release\net8.0\refint\RetakeSuite.dll
+C:\Users\Angel\Desktop\RSanity\obj\Release\net8.0\RetakeSuite.pdb
+C:\Users\Angel\Desktop\RSanity\obj\Release\net8.0\ref\RetakeSuite.dll
